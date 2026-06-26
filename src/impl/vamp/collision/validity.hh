@@ -1,5 +1,9 @@
 #pragma once
 
+// CoMotion modification notice:
+// This file was changed by Parasol Lab at the University of Illinois
+// Urbana-Champaign in 2026 to add cylinder environment-collision checks.
+
 #include <vamp/collision/shapes.hh>
 #include <vamp/collision/environment.hh>
 #include <vamp/collision/sphere_sphere.hh>

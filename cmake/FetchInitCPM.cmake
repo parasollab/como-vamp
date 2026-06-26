@@ -1,3 +1,8 @@
+# CoMotion modification notice:
+# This file was changed by Parasol Lab at the University of Illinois
+# Urbana-Champaign in 2026 to prefer a vendored CPM.cmake file and support
+# offline/bundled CoMotion builds.
+
 set(_VAMP_CPM_SOURCE_FILE "${CMAKE_CURRENT_LIST_DIR}/CPM.cmake")
 set(_VAMP_CPM_FILE "${_VAMP_CPM_SOURCE_FILE}")
 

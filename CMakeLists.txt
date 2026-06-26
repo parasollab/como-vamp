@@ -1,5 +1,10 @@
 cmake_minimum_required(VERSION 3.16...3.22)
 
+# CoMotion modification notice:
+# This file was changed by Parasol Lab at the University of Illinois
+# Urbana-Champaign in 2026 to adjust VAMP install/export metadata for use as a
+# bundled CoMotion dependency.
+
 option(VAMP_LTO "Use LTO." ON)
 option(VAMP_FORCE_COLORED_OUTPUT "Always produce ANSI-colored output." ON)
 option(VAMP_FORCE_CLANG "Force the use of Clang." OFF)

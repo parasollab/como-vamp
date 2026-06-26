@@ -1,5 +1,14 @@
 #pragma once
 
+// Copyright (c) 2026, Parasol Lab at the University of Illinois
+// Urbana-Champaign
+// SPDX-License-Identifier: Apache-2.0
+//
+// CoMotion addition notice:
+// This file was added by Parasol Lab at the University of Illinois
+// Urbana-Champaign in 2026 to provide the Planar3 robot model used by
+// CoMotion benchmark workloads.
+
 #include <vamp/vector.hh>
 #include <vamp/vector/math.hh>
 #include <vamp/collision/environment.hh>
