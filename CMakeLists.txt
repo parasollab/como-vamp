@@ -62,7 +62,7 @@ target_compile_features(vamp_cpp INTERFACE cxx_std_17)
 target_include_directories(vamp_cpp
     INTERFACE
         $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/src/impl>
-        $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}/vamp>
+        $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}>
 )
 
 target_link_libraries_system(vamp_cpp
@@ -81,6 +81,7 @@ endif()
 set_target_properties(vamp_cpp PROPERTIES
     VERSION ${PROJECT_VERSION}
     SOVERSION ${PROJECT_VERSION_MAJOR}
+    EXPORT_NAME vamp
 )
 
 # Create alias target for modern CMake usage
