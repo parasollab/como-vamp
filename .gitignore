@@ -8,6 +8,7 @@ compile_commands.json
 resources/*/problems/
 *.log
 *.png
+!resources/panda/meshes/visual/colors.png
 __pycache__/
 problems.json
 problems.pkl

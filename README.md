@@ -11,6 +11,13 @@
 
 [![Interactive Website](https://img.shields.io/badge/Interactive%20Website-8A2BE2)](https://zkingston.com/vamp-web)
 
+> **Como Comment:** This is the VAMP fork bundled with CoMotion. CoMotion
+> users should follow the [CoMotion installation instructions](https://github.com/parasollab/comotion#installation),
+> which fetch the pinned fork automatically. To clone this fork directly, use
+> `git clone https://github.com/parasollab/como-vamp.git`. Fork changes are
+> summarized in `COMOTION_CHANGES.md`; preserve `LICENSE.txt` and `licenses/`
+> when redistributing it. The remainder of this README describes upstream VAMP.
+
 ![Demo video](resources/capt_demo.gif)
 
 _For a full demonstration of VAMP running in real-time, see [this video](https://www.youtube.com/watch?v=BzDKdrU1VpM)_.

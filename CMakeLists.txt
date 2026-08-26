@@ -1,5 +1,10 @@
 cmake_minimum_required(VERSION 3.16...3.22)
 
+# CoMotion modification notice:
+# This file was changed by Parasol Lab at the University of Illinois
+# Urbana-Champaign in 2026 to adjust VAMP install/export metadata for use as a
+# bundled CoMotion dependency.
+
 option(VAMP_LTO "Use LTO." ON)
 option(VAMP_FORCE_COLORED_OUTPUT "Always produce ANSI-colored output." ON)
 option(VAMP_FORCE_CLANG "Force the use of Clang." OFF)
@@ -62,7 +67,7 @@ target_compile_features(vamp_cpp INTERFACE cxx_std_17)
 target_include_directories(vamp_cpp
     INTERFACE
         $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/src/impl>
-        $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}/vamp>
+        $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}>
 )
 
 target_link_libraries_system(vamp_cpp
@@ -81,6 +86,7 @@ endif()
 set_target_properties(vamp_cpp PROPERTIES
     VERSION ${PROJECT_VERSION}
     SOVERSION ${PROJECT_VERSION_MAJOR}
+    EXPORT_NAME vamp
 )
 
 # Create alias target for modern CMake usage
