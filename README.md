@@ -11,19 +11,12 @@
 
 [![Interactive Website](https://img.shields.io/badge/Interactive%20Website-8A2BE2)](https://zkingston.com/vamp-web)
 
-## CoMotion Fork Notice
-
-This repository is the CoMotion fork of VAMP used by CoMotion and the
-CoMotion OMPL fork. It preserves VAMP's Apache License 2.0; see
-`LICENSE.txt`.
-
-Some bundled third-party components have their own notices under `licenses/`.
-Redistributions of this fork should preserve `LICENSE.txt`, the files in
-`licenses/`, and the fork change summary in `COMOTION_CHANGES.md`. The vendored
-`cmake/CPM.cmake` file carries its own embedded MIT license notice. When this
-fork is distributed through CoMotion OMPL or CoMotion, those projects retain
-their own BSD 3-Clause licenses while this VAMP fork remains Apache-2.0
-licensed.
+> **Como Comment:** This is the VAMP fork bundled with CoMotion. CoMotion
+> users should follow the [CoMotion installation instructions](https://github.com/parasollab/comotion#installation),
+> which fetch the pinned fork automatically. To clone this fork directly, use
+> `git clone https://github.com/parasollab/como-vamp.git`. Fork changes are
+> summarized in `COMOTION_CHANGES.md`; preserve `LICENSE.txt` and `licenses/`
+> when redistributing it. The remainder of this README describes upstream VAMP.
 
 ![Demo video](resources/capt_demo.gif)
 

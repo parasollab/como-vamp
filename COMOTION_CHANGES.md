@@ -12,5 +12,7 @@ CoMotion include:
   0.40.1 with its embedded MIT license notice.
 - Cylinder environment-collision support.
 - A Planar3 robot model used by CoMotion benchmark workloads.
+- Corrected Panda link 5 visual mesh and material resources used by the
+  CoMotion path viewer.
 
 The fork remains distributed under the Apache License 2.0 in `LICENSE.txt`.
